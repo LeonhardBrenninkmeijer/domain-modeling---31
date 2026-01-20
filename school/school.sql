@@ -15,5 +15,22 @@ CREATE TABLE students (
 );
 
 -- Create the rest of the tables
+Create table teachers (
+  id Integer Primary Key AUTOINCREMENT,
+  first_name TEXT,
+  Last_name text,
+  bio text
+)
 
+create table courses (
+  id integer primary key AUTOINCREMENT,
+  name text,
+  description text
+)
 
+Create table sections (
+  id interger primary key AUTOINCREMENT,
+  time text,
+  course_id integer,
+  teacher_id Integer
+)
